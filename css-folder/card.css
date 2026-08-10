@@ -1,0 +1,179 @@
+
+.card{
+    border: 1px solid #708391;
+}
+
+.card:hover{
+    border-color: #676DF9;
+    cursor: pointer;
+}
+
+.card .card-body .d-flex .contact-avatar{
+    width: 30px;
+    height: 30px ;
+    background-color: #277aff;
+    position:relative;
+    margin-block-start: auto;
+}
+
+/* .card .card-body .d-flex .card-bord i.fa-star{
+ font-size: 10px;
+ width: 15px;
+ height: 15px;
+ border-radius: 50%;
+ color: white;
+ background-color: #FFAA00;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ position: absolute;
+ top: -5px;
+ right: -6px;
+}
+.card .card-body .d-flex .card-bord i.fa-heart-pulse{
+ font-size: 10px;
+ width: 15px;
+ height: 15px;
+ border-radius: 50%;
+ color: white;
+ background-color: #EB001F;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ position: absolute;
+ bottom: -5px;
+ right: -6px;
+} */
+
+
+.card .card-body .item1 i{
+    
+    background-color: #E8F2FF;
+    color: #3C7CF2;
+  
+}
+.card .card-body .item2 i{
+
+    background-color: #EAEFF9;
+    color: #676DF9;
+ 
+}
+.card .card-body .item3 i{
+  
+    background-color: #E5F7F3;
+    color: #06AA86;
+  
+}
+.card .card-body .item i{
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    font-size: 10px;
+}
+.card .card-body .icons-card i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    font-size: 15px;
+    border-radius: 5px;
+}
+
+.card .card-body .icons-card i.fa-phone{
+background-color: #E5F7F3;
+    color: #06AA86;
+}
+
+.card .card-body .icons-card i.fa-envelope{
+     
+    background-color: #EAEFF9;
+    color: #676DF9;
+}
+.card .card-body .icons-card .favorite.active{
+      width: 30px;
+    height: 30px;
+    background-color: #F9F9E8;
+    color: #F3AD00;
+    border: none;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+    
+}
+.card .card-body .icons-card .emergency.active{
+    width: 30px;
+    height: 30px;
+    background-color: #FFF0F3;
+    color: #EB001F;
+    border:none;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+}
+.card .card-body .icons-card i.fa-pen-to-square{
+    color: #708391;
+}
+.card .card-body .icons-card i.fa-trash{
+    color: #FA5842;
+}
+
+.card .card-body .f-e-button span.Family{
+    background: #277aff;
+    color: white;
+}
+
+
+.card .card-body .f-e-button span.Friends,
+.card .card-body .f-e-button span.Work,
+.card .card-body .f-e-button span.Other,
+.card .card-body .f-e-button span.Schoole{
+ background: #708391;
+ color: #F3AD00;
+}
+
+.contact-avatar.favorite::after{
+    content:"\f005";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    top:-6px;
+    right: -6px;
+    border: 1px solid white;
+    border-radius: 50%;
+    padding: 5px ;
+    background:#F3AD00;
+    width:15px;
+    height:15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    z-index: 2;
+    color: white;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15));
+} 
+.contact-avatar.emergency::before{
+    content:"\f21e";
+    font-family: "Font Awesome 6 Free";
+    display: inline-block;
+    font-weight: 900;
+    position: absolute;
+    bottom:-6px;
+    right: -6px;
+    border: 1px solid white;
+    border-radius: 50%;
+    padding: 5px ;
+    background:#FA5842;
+    width: 15px;
+    height: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    z-index: 2;
+    color:white;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15));
+} 
